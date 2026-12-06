@@ -2,6 +2,8 @@
 
 PyTorch implementation of a multimodal lung cancer histological subtyping pipeline inspired by *Clinical Prior Guided Cross-Modal Hierarchical Fusion for Histological Subtyping of Lung Cancer in CT Scans* (CM-DAC), evaluated on the public TCIA **Lung-PET-CT-Dx** dataset.
 
+Full project report: [report.pdf](report.pdf)
+
 The repository compares five models across CT volumes and structured clinical features:
 - `resnet3d`: image-only 3D ResNet baseline
 - `clinical_mlp`: tabular clinical metadata baseline
