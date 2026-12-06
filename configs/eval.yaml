@@ -1,0 +1,23 @@
+seed: 42
+demo_mode: auto
+paths:
+  output_dir: outputs
+  results_csv: outputs/tables/results.csv
+  run_dir: auto
+data:
+  manifest_csv: data/processed/manifest.csv
+  splits_dir: data/splits
+  clinical_features_csv: data/processed/clinical_features.csv
+  split: test
+model:
+  checkpoint: auto
+  config_yaml: auto
+  name: auto
+evaluation:
+  batch_size: 4
+  num_workers: 0
+  device: auto
+  class_names:
+    - adenocarcinoma
+    - large_or_squamous_cell_carcinoma
+    - small_cell_carcinoma

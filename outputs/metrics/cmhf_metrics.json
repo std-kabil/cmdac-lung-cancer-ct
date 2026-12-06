@@ -1,0 +1,52 @@
+{
+  "accuracy": 0.8148148148148148,
+  "macro_precision": 0.7462962962962963,
+  "macro_recall": 0.8140350877192982,
+  "macro_f1": 0.7740025740025741,
+  "macro_auc": 0.8876107566897041,
+  "auc_note": "",
+  "confusion_matrix": [
+    [
+      32,
+      4,
+      2
+    ],
+    [
+      4,
+      6,
+      0
+    ],
+    [
+      0,
+      0,
+      6
+    ]
+  ],
+  "per_class": [
+    {
+      "class_index": 0,
+      "precision": 0.8888888888888888,
+      "recall": 0.8421052631578947,
+      "f1": 0.8648648648648649,
+      "support": 38
+    },
+    {
+      "class_index": 1,
+      "precision": 0.6,
+      "recall": 0.6,
+      "f1": 0.6,
+      "support": 10
+    },
+    {
+      "class_index": 2,
+      "precision": 0.75,
+      "recall": 1.0,
+      "f1": 0.8571428571428571,
+      "support": 6
+    }
+  ],
+  "test_loss": 0.49434466447149006,
+  "model": "cmhf",
+  "run_dir": "outputs/runs/cmhf_20260529_214616",
+  "demo": false
+}

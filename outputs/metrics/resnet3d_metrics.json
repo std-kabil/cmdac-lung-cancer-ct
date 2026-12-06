@@ -1,0 +1,52 @@
+{
+  "accuracy": 0.7407407407407407,
+  "macro_precision": 0.4275362318840579,
+  "macro_recall": 0.44912280701754387,
+  "macro_f1": 0.4338624338624338,
+  "macro_auc": 0.6568137515505937,
+  "auc_note": "",
+  "confusion_matrix": [
+    [
+      36,
+      2,
+      0
+    ],
+    [
+      6,
+      4,
+      0
+    ],
+    [
+      4,
+      2,
+      0
+    ]
+  ],
+  "per_class": [
+    {
+      "class_index": 0,
+      "precision": 0.782608695652174,
+      "recall": 0.9473684210526315,
+      "f1": 0.8571428571428571,
+      "support": 38
+    },
+    {
+      "class_index": 1,
+      "precision": 0.5,
+      "recall": 0.4,
+      "f1": 0.4444444444444444,
+      "support": 10
+    },
+    {
+      "class_index": 2,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 6
+    }
+  ],
+  "test_loss": 0.7578849579606738,
+  "model": "resnet3d",
+  "run_dir": "outputs/runs/resnet3d_20260529_214416",
+  "demo": false
+}

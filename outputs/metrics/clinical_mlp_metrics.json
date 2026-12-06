@@ -1,0 +1,52 @@
+{
+  "accuracy": 0.7407407407407407,
+  "macro_precision": 0.6333333333333333,
+  "macro_recall": 0.6339181286549708,
+  "macro_f1": 0.6202991452991453,
+  "macro_auc": 0.8673267765373028,
+  "auc_note": "",
+  "confusion_matrix": [
+    [
+      33,
+      3,
+      2
+    ],
+    [
+      8,
+      2,
+      0
+    ],
+    [
+      1,
+      0,
+      5
+    ]
+  ],
+  "per_class": [
+    {
+      "class_index": 0,
+      "precision": 0.7857142857142857,
+      "recall": 0.868421052631579,
+      "f1": 0.825,
+      "support": 38
+    },
+    {
+      "class_index": 1,
+      "precision": 0.4,
+      "recall": 0.2,
+      "f1": 0.26666666666666666,
+      "support": 10
+    },
+    {
+      "class_index": 2,
+      "precision": 0.7142857142857143,
+      "recall": 0.8333333333333334,
+      "f1": 0.7692307692307693,
+      "support": 6
+    }
+  ],
+  "test_loss": 0.5026653196130481,
+  "model": "clinical_mlp",
+  "run_dir": "outputs/runs/clinical_mlp_20260529_214317",
+  "demo": false
+}

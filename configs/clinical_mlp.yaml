@@ -1,0 +1,24 @@
+seed: 42
+demo_mode: auto
+model:
+  name: clinical_mlp
+  num_classes: 3
+  clinical_dim: auto
+  hidden_dim: 64
+  embedding_dim: 128
+data:
+  manifest_csv: data/processed/manifest.csv
+  splits_dir: data/splits
+  clinical_features_csv: data/processed/clinical_features.csv
+training:
+  batch_size: 8
+  epochs: 20
+  learning_rate: 0.00025
+  weight_decay: 0.0001
+  optimizer: Adam
+  scheduler: ReduceLROnPlateau
+  early_stopping_patience: 7
+  num_workers: 0
+  device: auto
+outputs:
+  output_dir: outputs

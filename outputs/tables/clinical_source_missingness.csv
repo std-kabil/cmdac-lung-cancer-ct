@@ -1,0 +1,11 @@
+column,missing_count,missing_fraction,unique_values
+No.,0,0.0,355
+NewPatientID,0,0.0,355
+Sex,0,0.0,2
+Age,1,0.0028169014084507044,52
+weight (kg),4,0.011267605633802818,88
+T-Stage,0,0.0,10
+N-Stage,0,0.0,4
+Ｍ-Stage,0,0.0,7
+Histopathological grading,210,0.5915492957746479,9
+Smoking History,0,0.0,2

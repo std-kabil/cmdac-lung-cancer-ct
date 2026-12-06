@@ -1,0 +1,14 @@
+torch
+torchvision
+numpy
+pandas
+scikit-learn
+matplotlib
+tqdm
+pyyaml
+SimpleITK
+nibabel
+monai
+transformers
+pydicom
+openpyxl

@@ -1,0 +1,53 @@
+{
+  "accuracy": 0.7592592592592593,
+  "macro_precision": 0.5183673469387755,
+  "macro_recall": 0.4578947368421053,
+  "macro_f1": 0.46130268199233715,
+  "macro_auc": 0.7784079833421939,
+  "auc_note": "",
+  "confusion_matrix": [
+    [
+      37,
+      1,
+      0
+    ],
+    [
+      6,
+      4,
+      0
+    ],
+    [
+      6,
+      0,
+      0
+    ]
+  ],
+  "per_class": [
+    {
+      "class_index": 0,
+      "precision": 0.7551020408163265,
+      "recall": 0.9736842105263158,
+      "f1": 0.8505747126436781,
+      "support": 38
+    },
+    {
+      "class_index": 1,
+      "precision": 0.8,
+      "recall": 0.4,
+      "f1": 0.5333333333333333,
+      "support": 10
+    },
+    {
+      "class_index": 2,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 6
+    }
+  ],
+  "loss": 0.9377526768616268,
+  "model": "contrastive",
+  "run_dir": "outputs/runs/contrastive_20260529_214700",
+  "split": "test",
+  "demo": false
+}

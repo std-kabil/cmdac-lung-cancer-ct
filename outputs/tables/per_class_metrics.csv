@@ -1,0 +1,16 @@
+class_index,precision,recall,f1,support,model,class_name,split,demo,run_dir
+0,0.7857142857142857,0.868421052631579,0.825,38,clinical_mlp,adenocarcinoma,test,False,outputs/runs/clinical_mlp_20260529_214317
+1,0.4,0.2,0.2666666666666666,10,clinical_mlp,large_or_squamous_cell_carcinoma,test,False,outputs/runs/clinical_mlp_20260529_214317
+2,0.7142857142857143,0.8333333333333334,0.7692307692307693,6,clinical_mlp,small_cell_carcinoma,test,False,outputs/runs/clinical_mlp_20260529_214317
+0,0.782608695652174,0.9473684210526316,0.8571428571428571,38,resnet3d,adenocarcinoma,test,False,outputs/runs/resnet3d_20260529_214416
+1,0.5,0.4,0.4444444444444444,10,resnet3d,large_or_squamous_cell_carcinoma,test,False,outputs/runs/resnet3d_20260529_214416
+2,0.0,0.0,0.0,6,resnet3d,small_cell_carcinoma,test,False,outputs/runs/resnet3d_20260529_214416
+0,0.7948717948717948,0.8157894736842105,0.8051948051948052,38,simple_fusion,adenocarcinoma,test,False,outputs/runs/simple_fusion_20260529_214515
+1,0.4444444444444444,0.4,0.4210526315789473,10,simple_fusion,large_or_squamous_cell_carcinoma,test,False,outputs/runs/simple_fusion_20260529_214515
+2,0.6666666666666666,0.6666666666666666,0.6666666666666666,6,simple_fusion,small_cell_carcinoma,test,False,outputs/runs/simple_fusion_20260529_214515
+0,0.8888888888888888,0.8421052631578947,0.8648648648648649,38,cmhf,adenocarcinoma,test,False,outputs/runs/cmhf_20260529_214616
+1,0.6,0.6,0.6,10,cmhf,large_or_squamous_cell_carcinoma,test,False,outputs/runs/cmhf_20260529_214616
+2,0.75,1.0,0.8571428571428571,6,cmhf,small_cell_carcinoma,test,False,outputs/runs/cmhf_20260529_214616
+0,0.7551020408163265,0.9736842105263158,0.8505747126436781,38,contrastive,adenocarcinoma,test,False,outputs/runs/contrastive_20260529_214700
+1,0.8,0.4,0.5333333333333333,10,contrastive,large_or_squamous_cell_carcinoma,test,False,outputs/runs/contrastive_20260529_214700
+2,0.0,0.0,0.0,6,contrastive,small_cell_carcinoma,test,False,outputs/runs/contrastive_20260529_214700

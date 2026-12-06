@@ -1,0 +1,25 @@
+seed: 42
+demo_mode: auto
+model:
+  name: resnet3d
+  num_classes: 3
+  in_channels: 1
+  base_channels: 16
+  embedding_dim: 128
+data:
+  manifest_csv: data/processed/manifest.csv
+  splits_dir: data/splits
+  patch_size: [32, 32, 32]
+  clinical_features_csv: data/processed/clinical_features.csv
+training:
+  batch_size: 4
+  epochs: 20
+  learning_rate: 0.00025
+  weight_decay: 0.0001
+  optimizer: Adam
+  scheduler: ReduceLROnPlateau
+  early_stopping_patience: 7
+  num_workers: 0
+  device: auto
+outputs:
+  output_dir: outputs

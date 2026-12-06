@@ -1,0 +1,10 @@
+split,label,count
+train,adenocarcinoma,175
+train,large_or_squamous_cell_carcinoma,46
+train,small_cell_carcinoma,27
+val,adenocarcinoma,38
+val,large_or_squamous_cell_carcinoma,10
+val,small_cell_carcinoma,5
+test,adenocarcinoma,38
+test,large_or_squamous_cell_carcinoma,10
+test,small_cell_carcinoma,6

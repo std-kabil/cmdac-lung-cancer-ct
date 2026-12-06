@@ -1,0 +1,6 @@
+model,total_parameters,trainable_parameters
+clinical_mlp,10755,10755
+resnet3d,914259,914259
+simple_fusion,945171,945171
+cmhf,1114199,1114199
+contrastive,1114711,1114711

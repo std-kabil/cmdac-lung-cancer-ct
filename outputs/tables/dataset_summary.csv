@@ -1,0 +1,2 @@
+num_cases,num_classes,demo,roi_modes,num_cases_with_boxes,num_center_crop_fallback,clinical_available
+355,3,False,"box, center_crop",350,5,True

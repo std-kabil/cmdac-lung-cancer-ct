@@ -1,0 +1,34 @@
+seed: 42
+demo_mode: auto
+model:
+  name: contrastive
+  num_classes: 3
+  in_channels: 1
+  base_channels: 16
+  clinical_dim: auto
+  embedding_dim: 128
+  text_encoder: hash_bow
+  temperature: 0.07
+  class_names:
+    - adenocarcinoma
+    - large_or_squamous_cell_carcinoma
+    - small_cell_carcinoma
+  prompts:
+    - "A CT scan showing lung cancer subtype: {class_name}."
+    - "A pulmonary lesion with histological features of {class_name}."
+data:
+  manifest_csv: data/processed/manifest.csv
+  splits_dir: data/splits
+  clinical_features_csv: data/processed/clinical_features.csv
+training:
+  batch_size: 4
+  epochs: 20
+  learning_rate: 0.00025
+  weight_decay: 0.0001
+  optimizer: Adam
+  scheduler: ReduceLROnPlateau
+  early_stopping_patience: 7
+  num_workers: 0
+  device: auto
+outputs:
+  output_dir: outputs

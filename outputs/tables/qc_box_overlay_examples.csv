@@ -1,0 +1,10 @@
+case_id,label,z_index,series_path
+A0001,adenocarcinoma,46,data/raw/lung_pet_ct_dx/images/Lung-PET-CT-Dx/Lung_Dx-A0001/04-04-2007-NA-Chest-07990/2.000000-5mm-40805
+A0002,adenocarcinoma,16,data/raw/lung_pet_ct_dx/images/Lung-PET-CT-Dx/Lung_Dx-A0002/04-25-2007-NA-ThoraxAThoraxRoutine Adult-34834/3.000000-ThoraxRoutine  8.0.0  B40f-10983
+A0003,adenocarcinoma,14,data/raw/lung_pet_ct_dx/images/Lung-PET-CT-Dx/Lung_Dx-A0003/07-07-2006-NA-ThoraxAThoraxRoutine Adult-24087/2.000000-ThoraxRoutine  10.0  B70f-09713
+E0001,large_or_squamous_cell_carcinoma,80,data/raw/lung_pet_ct_dx/images/Lung-PET-CT-Dx/Lung_Dx-E0001/10-25-2007-NA-lung-83596/2.000000-A phase 5mm Stnd SS50-58188
+E0002,large_or_squamous_cell_carcinoma,40,data/raw/lung_pet_ct_dx/images/Lung-PET-CT-Dx/Lung_Dx-E0002/03-21-2009-NA-ThoraxThoraxabdo Adult-84326/2.000000-ThoraxRoutine  5.0.0  B70f-97697
+E0003,large_or_squamous_cell_carcinoma,66,data/raw/lung_pet_ct_dx/images/Lung-PET-CT-Dx/Lung_Dx-E0003/05-07-2009-NA-lungc-94734/2.000000-5mm Stnd SS50-20037
+B0001,small_cell_carcinoma,92,data/raw/lung_pet_ct_dx/images/Lung-PET-CT-Dx/Lung_Dx-B0001/02-01-2009-NA-CHC-47122/2.000000-A phase 5mm Stnd SS50-05616
+B0002,small_cell_carcinoma,68,data/raw/lung_pet_ct_dx/images/Lung-PET-CT-Dx/Lung_Dx-B0002/04-12-2009-NA-lungc-15960/2.000000-5mm Stnd SS50-62279
+B0003,small_cell_carcinoma,93,data/raw/lung_pet_ct_dx/images/Lung-PET-CT-Dx/Lung_Dx-B0003/07-26-2008-NA-CHC-02964/3.000000-A phase 5mm Stnd SS50-12924

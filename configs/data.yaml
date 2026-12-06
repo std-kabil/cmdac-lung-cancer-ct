@@ -1,0 +1,43 @@
+seed: 42
+demo_mode: auto
+paths:
+  raw_dir: data/raw
+  processed_dir: data/processed
+  splits_dir: data/splits
+  outputs_dir: outputs
+  manifest_csv: data/processed/manifest.csv
+  clinical_csv: data/raw/clinical.csv
+  labels_csv: data/raw/labels.csv
+  boxes_csv: data/raw/boxes.csv
+data:
+  id_column: case_id
+  image_column: image_path
+  label_column: label
+  clinical_id_column: case_id
+  supported_extensions:
+    - .nii
+    - .nii.gz
+    - .npy
+    - .npz
+preprocessing:
+  resample_spacing: [1.0, 1.0, 1.0]
+  apply_resampling: true
+  window_level: -600
+  window_width: 1500
+  patch_size: [32, 32, 32]
+  crop_mode: center
+  save_dtype: float32
+demo:
+  num_samples: 24
+  num_classes: 3
+  class_names:
+    - adenocarcinoma
+    - small_cell_carcinoma
+    - large_or_squamous_cell_carcinoma
+  patch_size: [32, 32, 32]
+  clinical_features: 6
+splits:
+  train_fraction: 0.7
+  val_fraction: 0.15
+  test_fraction: 0.15
+  stratify: true
